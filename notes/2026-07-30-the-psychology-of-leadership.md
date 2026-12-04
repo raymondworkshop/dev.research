@@ -31,7 +31,7 @@ color_map: yellow→info; pink+purple→insights; blue→how
 because of **their internal desire to control their lives**, **learn about the world**,and **accomplish somethign that endures**    
 
 * The leader's job is to **set goals for their organization and individuals**  
-    - **measurable goals aer essential in business and life**    
+    - **measurable goals are essential in business and life**    
     - goals enhance communication, collaboration, and performance evaluations. they motivate and align organizations   
     - the goal will serve to organize and measure the best of our energies and skills  
 
@@ -42,7 +42,7 @@ because of **their internal desire to control their lives**, **learn about the w
     - **differentiate between luck and skill**. make sure you **examine your decision-making process**    
 
 ### P2 **Happiness leads to success**  
-*  Companies should **max profits for shareholders** as long as they also casre for employees, clients, and the environment  
+*  Companies should **max profits for shareholders** as long as they also care for employees, clients, and the environment  
 
 * Happiness comes from positive emotions + Engagement/flow,  relationships, meaning, and accomplishments  
     - maintain positive relationships with people around them  
@@ -54,7 +54,6 @@ because of **their internal desire to control their lives**, **learn about the w
     -  by estimating how much it contributes to his goal of making money for hsi clients  
     - **focusing on high return on time spent** activities are more likely to **align with your long-term goals and values**    
 
-
 * **Applying ROTS as a leader**     
     - focus on high ROTS meeting  
 
@@ -63,6 +62,7 @@ because of **their internal desire to control their lives**, **learn about the w
 * Your goals should be **clear, and the rewards or feedback should be well-defined**     
     - The business world, is full of randomness, which means non-linear goals  
     - **SMART goals should be specific, measurable, achievalbe, realistic, and time-based**. Each of these elements max flow  
+
 
 ### P4 **Prioritize Relationships**    
 * whether people emphasized **positive working relationships**    
@@ -168,11 +168,75 @@ because of **their internal desire to control their lives**, **learn about the w
 
 * TODO  
 
+### P10 Optimize stress for peak performance  
+* **the YD law help you manage stress** across three dim: your own, your employees', and your organizations's  
+
+* **Find the optimal stress level** 
+    - you want to **take on a task that uses all of who you are**.
+    handball requires every ounce of my ability.
+    but you **need the possibility of winning**. Don't ask the impossible; it leads to anxiety.  
+
+    - **the more complex** the work, the more you need to **concentrate**, and **the lower the optimal stress level**. 
+
+    - you need to **be calm enough to perform optimally**  
+
+*  calibrate your team's goals as a function of task difficulty  
+    - set the bar high and give feedback such that people remain engaged and on their toes.
+    But don't overdo it.  
+
+* in my division, I calibrate goals to be hard to reach, yet attainable  
+
+
+### P11  **Work backwards from your goals**    
+* **control theory as a framework to dynamically manage execution** against a plan.  
+    - start from the endpoint. **work backward from your big goal to develop** plans, milestones, and perfromance indicators  
+
+    - optimize the path. **Set targets to be difficult yet achievable**.
+    **manage expectations and build a plan** that will allow your or your team to make progress
+    at a rate that max engagement  
+
+    -  don't anchor decisions on past information.
+    **when results deviate from your plan**,**adjust execution based on forward-looking analysis** 
+    (working backward from your endpoint) rather than what has happened so far  
+
+* **address execution setbacks** via control theory model  
+    - should you **re-baseline the project**?  
+        + senior managers **want bad news to travel fast**. They **also want to hear solutions**, not just problems  
+        + **plan backward from the endpoint**    
+            - don't focus on what has happened and is no longer relevant.
+            **Look forward**. **Be prepared to cut your losses**.
+            **Hit the reset button and re-baseline**.  
+        + keep teams small and avoid the telephone game  
+            - create a virtual team that removes tradional departmental silos  
+            - give this team a common goal  
+            - implement the agile method  
+
+* begin today with **the picture of the end of your life** as you frame the reference or the criterion by which everything else is examined  
+    - **when we really know what is deeply important**, to us, and, keeping that picture in mind,
+    **we manage ourselves each day to do what really matters most**    
+    - you ask yourself: **does this issue matter to what is deeply important**? 
+    asking myself this question has helped me **manage stress**.
+    when someone says something negative to you, **is it worth a large allocation of your mental energy**?  
+
+
+
+### P12 Learn strategic patience  
+* evaluate whether it was **critical and time-sensitive**    
+    - your standards should be **a function of how much time you have left to decide**    
+    -  if you have a long window to decide, you should keep your options open  
+    - sometimes, issues will resolve themselves without your involvement  
+
+* learn meditation, observe your thinking patterns  
+    - **insert a mini-pause** **between the stimulus and your reaction**  
+    - use the mini-pause to ask yourself, **is this worth** a strong reaction?  
+    - recognize when you're overreacting, just **observe**    
+
+
 ### P13  **Focus on what matters**  
 * separate signal from noise is to **take a long-term perspective**  
     
 * **find a mentor you can talk to about your challenges**    
-    - someone with experience and perspective  
+    - someone with experience and perspective who doesn't have skin in the game  
     - **ask them to provide a clinical, unbiased assessment of your challenges**    
 
 * **Stay close to revenues**    
@@ -182,8 +246,7 @@ because of **their internal desire to control their lives**, **learn about the w
     - "where's the revenue stream, and how can I get closer to it? "  
 
 * **Build your human capital**    
-    - anything that differentiates you from your peers and that no one can take away from you. 
-    your **network of industry contacts**,
+    - anything that differentiates you from your peers and that no one can take away from you. your **network of industry contacts**,
     your **publications** in academic journals, 
     your **reputation** on the conference circuit,
     your educational credentials, etc 
@@ -207,14 +270,13 @@ because of **their internal desire to control their lives**, **learn about the w
 
 *  **emphasize communication**    
     - in corporate life, **collaboration and teamwork** are essential.  
-        + on the job, maybe as much as half of your success is determined by how well you communicate  
+        + on the job, maybe as much as half of your success is determined by **how well you communicate**    
 
-    - write weekly updates. communicate clearly in meetings and presentations  
+    - write weekly updates. **communicate clearly** in meetings and presentations  
 
 *  **pay attention to details**    
     - always double- and triple-check your work  
-    - **do a few things very well and pay attention to details** than to take on too many projects
-    and deliver 'just ok' work  
+    - **do a few things very well and pay attention to details** than to take on too many projects and deliver 'just ok' work  
 
 * **take care of yourself**  
     - **mind your diet, exercise, and sleep**  
@@ -229,12 +291,9 @@ because of **their internal desire to control their lives**, **learn about the w
     and the hardest part of my job, **resolving conflicts** 
 
 * **Empathy** is the key  
-    - you must **listen and understand the perspective of others**,
-    especially if it's different from yours.
-    **Understand why people think what they think and do what they do**.
+    - you must **listen and understand the perspective of others**,especially if it's different from yours.  **Understand why people think what they think and do what they do**.  
     - **All behavior is purposeful**. If someone's behavior doesn't make sense to you,that's often because you have not taken the time to **explore the underlying reasons for it**  
      
-
 * Big Five traits  
     - extraversion  
     - agreeableness  
@@ -256,13 +315,11 @@ because of **their internal desire to control their lives**, **learn about the w
 * balance agreeableness with the courage to make unpopular yet necessary decisions  
 
 * Agreeableness is **the willingness to go along and get along** - not having to have it your way    
-    - if you're too agreeable, some people will take advantage of you.
-    There are advantages to **a bit of disagreeableness**.  
+    - if you're too agreeable, some people will take advantage of you.  There are advantages to **a bit of disagreeableness**.  
     
 * be disagreeable about 10% of the time.
     - **learn to pick your battles**  
-    - you're pushing people to grow, especially if you're **giving them feedback in a respectful way** that 
-    lets them know they're valeud  
+    - you're pushing people to grow, especially if you're **giving them feedback in a respectful way** that lets them know they're valeud  
 
 ### P16 TODO  
 
