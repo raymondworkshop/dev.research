@@ -27,3 +27,5 @@
 - [[stoicism]]
 - [[negative-visualization]]
 - [[social-duty]]
+- [[strategic-patience]]
+- [[optimize-stress]]

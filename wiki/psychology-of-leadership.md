@@ -1,4 +1,4 @@
-[AI Synthesis]: Leadership here is a mental game played with other people. You inspire them after you understand yourself. This highlight set covers principles 1–9 on goals, principle 13 on what matters in execution, and principles 14–15 on personality.
+[AI Synthesis]: Leadership here is a mental game played with other people. You inspire them after you understand yourself. This highlight set covers principles 1–13 on goals, stress, execution, and priorities, and principles 14–15 on personality.
 
 ### Inspire after you understand yourself
 * A leader’s job is to inspire others.
@@ -29,6 +29,9 @@
 - [[role-models]]
 - [[social-comparison]]
 - [[core-beliefs]]
+- [[optimize-stress]]
+- [[work-backwards]]
+- [[strategic-patience]]
 - [[focus-on-what-matters]]
 - [[read-the-room]]
 - [[be-disagreeable]]

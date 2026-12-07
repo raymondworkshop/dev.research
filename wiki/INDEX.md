@@ -11,6 +11,9 @@
 - [[role-models]] - Read motivations; keep health, family, and relationships intact; widen compensation.
 - [[social-comparison]] - Competition motivates; gratitude and trust keep it inside the mission.
 - [[core-beliefs]] - Beliefs you feel deeply; trace them and upgrade the ones that distort judgment.
+- [[optimize-stress]] - Calibrate pressure to task complexity on the Yerkes-Dodson curve; keep winning possible.
+- [[work-backwards]] - Plan from the endpoint with control theory; re-baseline setbacks; filter by what matters most.
+- [[strategic-patience]] - Keep options open when time allows; pause between stimulus and reaction.
 - [[focus-on-what-matters]] - Long horizon, mentor, revenue, human capital, craft, the corporate athlete.
 - [[read-the-room]] - Behavior is purposeful; stop extroverts and call on introverts.
 - [[be-disagreeable]] - Go along most of the time; disagree about a tenth, with respect.

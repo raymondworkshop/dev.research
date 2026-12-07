@@ -28,4 +28,5 @@
 - [[happiness-leads-to-success]]
 - [[measurable-goals]]
 - [[mastery-goals]]
+- [[optimize-stress]]
 - [[focus-on-what-matters]]

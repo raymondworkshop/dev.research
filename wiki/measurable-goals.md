@@ -29,5 +29,7 @@
 - [[psychology-of-leadership]]
 - [[mastery-goals]]
 - [[engagement-goals]]
+- [[optimize-stress]]
+- [[work-backwards]]
 - [[dichotomy-of-control]]
 - [[luck-and-risk]]

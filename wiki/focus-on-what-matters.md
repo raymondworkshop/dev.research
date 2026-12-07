@@ -8,7 +8,7 @@
 * Expectations shape happiness. Manage them with care.
 
 ### A mentor
-* Find a mentor you can talk to about your challenges: someone with experience and perspective.
+* Find a mentor you can talk to about your challenges: someone with experience and perspective who does not have skin in the game.
 * Ask for a clinical, unbiased assessment of the challenge.
 
 ### Stay close to revenue
@@ -50,4 +50,6 @@
 - [[measurable-goals]]
 - [[role-models]]
 - [[core-beliefs]]
+- [[work-backwards]]
+- [[strategic-patience]]
 - [[identify-your-game]]
