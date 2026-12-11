@@ -125,7 +125,7 @@ File onto these + wiki/INDEX.md. No extra pages unless nothing fits (note in IND
 - Never modify notes/. Wiki only: curated pages, not a highlight dump.
 - Strip export labels (`[info]` `[insights]` `[how]`); keep author meaning; do not invent quotes.
 - AI prose (intro/merge/framing): prefix `[AI Synthesis]:` on that line.
-- Cite #### reference (prefer books/…) then note path. No chapter summaries/quizzes.
+- Cite #### reference (prefer sources/…) then note path. No chapter summaries/quizzes.
 - Signals: ### = theme; **bold**/[insights] = theme suggestions; [how] = Actions; [info] = detail.
 - Page: `[AI Synthesis]:` intro → ### sections → ### Actions → ## Sources → ## Related Topics
 - [[wikilinks]] between themes. Always emit updated wiki/INDEX.md. Flag contradictions briefly if needed.

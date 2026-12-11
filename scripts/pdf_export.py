@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export PDF file highlights to notes/ as Markdown (books-export twin).
 
-Reads annotation objects embedded in books/*.pdf (Preview, Adobe, Books
+Reads annotation objects embedded in sources/*.pdf (Preview, Adobe, Books
 “export annotations into file”, etc.).
 
 Color labels (same as books-export):
@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "notes"
-BOOKS_DIR = ROOT / "books"
+BOOKS_DIR = ROOT / "sources"
 
 # Mirror Apple Books ZANNOTATIONSTYLE buckets
 STYLE_BUCKET = {
@@ -422,12 +422,12 @@ def write_export(book: BookExport, out_dir: Path) -> Path | None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Export PDF highlight annotations from books/ to notes/."
+        description="Export PDF highlight annotations from sources/ to notes/."
     )
     parser.add_argument(
         "book",
         nargs="?",
-        help='PDF name match in books/ (example: "Seduction Bible")',
+        help='PDF name match in sources/ (example: "Seduction Bible")',
     )
     parser.add_argument(
         "--list",
@@ -486,7 +486,7 @@ def main() -> int:
         return 0
 
     if not exports:
-        print("No PDFs with highlight annotations found in books/.")
+        print("No PDFs with highlight annotations found in sources/.")
         return 1
 
     written: list[Path] = []

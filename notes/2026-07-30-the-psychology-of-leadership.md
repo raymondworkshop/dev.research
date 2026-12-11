@@ -219,7 +219,6 @@ because of **their internal desire to control their lives**, **learn about the w
     when someone says something negative to you, **is it worth a large allocation of your mental energy**?  
 
 
-
 ### P12 Learn strategic patience  
 * evaluate whether it was **critical and time-sensitive**    
     - your standards should be **a function of how much time you have left to decide**    

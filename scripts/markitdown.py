@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOKS_DIR = ROOT / "books"
+BOOKS_DIR = ROOT / "sources"
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 # Avoid shadowing the installed `markitdown` package with this wrapper file.
@@ -19,6 +19,8 @@ def normalize(text: str) -> str:
 
 
 def convertible_books() -> list[Path]:
+    if not BOOKS_DIR.is_dir():
+        raise ValueError(f"Book directory not found: {BOOKS_DIR}")
     return sorted(
         path
         for path in BOOKS_DIR.iterdir()
@@ -29,7 +31,7 @@ def convertible_books() -> list[Path]:
 def find_book(book_name: str) -> Path:
     candidates = convertible_books()
     if not candidates:
-        raise ValueError("No convertible book files found in books/.")
+        raise ValueError("No convertible book files found in sources/.")
 
     query = normalize(book_name)
     exact = [
@@ -65,16 +67,16 @@ def find_book(book_name: str) -> Path:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Convert a book in books/ to Markdown via markitdown."
+        description="Convert a book in sources/ to Markdown via markitdown."
     )
     parser.add_argument(
         "book_name",
-        help='Book name to match in books/ (example: "Think and Grow Rich")',
+        help='Book name to match in sources/ (example: "Think and Grow Rich")',
     )
     parser.add_argument(
         "-o",
         "--output",
-        help="Optional output markdown path. Defaults to books/<book-stem>.md",
+        help="Optional output markdown path. Defaults to sources/<book-stem>.md",
     )
     parser.add_argument(
         "--force",

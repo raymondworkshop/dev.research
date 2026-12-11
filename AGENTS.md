@@ -5,15 +5,15 @@ Personal KB: read → notes → wiki → apply.
 | Path | Who | Role |
 |------|-----|------|
 | `notes/` | you | Never modify |
-| `books/` | you | Full text for cites |
+| `sources/` | you | Full text for cites |
 | `wiki/` | AI | Curated theme pages (not a highlight dump) |
 | `outputs/` | AI | Long reports |
 
 ### Rules
-- Sources of truth: `notes/` + `books/`.
+- Sources of truth: `notes/` + `sources/`.
 - Wiki: strip `[info]`/`[insights]`/`[how]`; file author meaning cleanly.
 - AI prose (intros, merges, framing, study-partner plans): prefix `[AI Synthesis]:` on that line.
-- Cite only that note’s `#### reference` (prefer `books/…`). No summaries/quizzes unless asked.
+- Cite only that note’s `#### reference` (prefer `sources/…`). No summaries/quizzes unless asked.
 
 ### Signals (compile/study only — do not copy into wiki)
 | Mark | Use |

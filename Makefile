@@ -8,14 +8,14 @@ PIP := $(VENV)/bin/pip
 
 help:
 	@echo "Commands:"
-	@echo "  make ingest   - Build vector index from books/ + wiki/ + notes/"
+	@echo "  make ingest   - Build vector index from sources/ + wiki/ + notes/"
 	@echo "  make query    - Test RAG retrieval (MSG='...')"
 	@echo "  make serve    - Start FastAPI backend on :8000"
 	@echo "  make site     - Start backend + frontend"
 	@echo "  make publish  - Deploy to CF Pages (wiki-research-4qo.pages.dev)"
 	@echo ""
 	@echo "Research Commands:"
-	@echo "  make markitdown BOOK='Think and Grow Rich' - Make markdown from a book file"
+	@echo "  make markitdown BOOK='Think and Grow Rich' - Convert a book file to sources/"
 	@echo "  make books-export [BOOK='title|id'] - Export Apple Books highlights → notes/"
 	@echo "  make books-export LIST=1           - List books (count, id prefix, title)"
 	@echo "  make pdf-export [BOOK='title']     - Export PDF-file highlights → notes/"
@@ -47,7 +47,7 @@ books-export: $(VENV)/bin/activate
 	  cd $(ROOT) && $(PY) scripts/books_export.py "$(BOOK)"; \
 	fi
 
-# Export highlight annotations embedded in books/*.pdf → notes/
+# Export highlight annotations embedded in sources/*.pdf → notes/
 # Usage: make pdf-export
 #        make pdf-export BOOK='Seduction Bible'
 #        make pdf-export LIST=1

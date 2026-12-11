@@ -18,7 +18,7 @@ LOCAL_EMBED_DIR = DATABASE_PATH / "models" / "embeddings"
 
 PROMPTS_DIR = ROOT / "prompts"
 WIKI_DIR = ROOT / "wiki"
-BOOKS_DIR = ROOT / "books"
+BOOKS_DIR = ROOT / "sources"
 NOTES_DIR = ROOT / "notes"
 RAW_DIR = NOTES_DIR  # alias: formerly raw/
 

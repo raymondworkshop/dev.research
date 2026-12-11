@@ -24,12 +24,12 @@ from services.tagger import tag_chunk
 
 def collect_chunks() -> list[dict]:
     all_chunks = []
-    print("Chunking books/TheDailyStoic...")
+    print("Chunking sources/TheDailyStoic...")
     ds = chunk_daily_stoic(BOOKS_DIR / "TheDailyStoic366Meditations.md")
     print(f"  {len(ds)} chunks")
     all_chunks.extend(ds)
 
-    print("Chunking books/沉思录.md...")
+    print("Chunking sources/沉思录.md...")
     med = chunk_meditations(BOOKS_DIR / "沉思录.md")
     print(f"  {len(med)} chunks")
     all_chunks.extend(med)

@@ -27,7 +27,7 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "notes"
-BOOKS_DIR = ROOT / "books"
+BOOKS_DIR = ROOT / "sources"
 
 BOOKS_HOME = Path.home() / "Library/Containers/com.apple.iBooksX/Data/Documents"
 ANNOTATION_DIR = BOOKS_HOME / "AEAnnotation"
@@ -142,17 +142,31 @@ def newest_sqlite(directory: Path) -> Path:
             f"Apple Books folder not found: {directory}\n"
             "Open Books once on this Mac so annotations sync locally."
         )
+    try:
+        entries = list(directory.iterdir())
+    except PermissionError as exc:
+        exe = Path(sys.executable).resolve()
+        raise PermissionError(
+            f"macOS blocked reading {directory} ({exc.strerror}).\n"
+            "Grant Full Disk Access to the Python that runs this command, then reopen Terminal:\n"
+            "  System Settings → Privacy & Security → Full Disk Access\n"
+            f"  Add: {exe}"
+        ) from exc
     files = sorted(
         (
             path
-            for path in directory.glob("*.sqlite")
-            if path.is_file() and not path.name.endswith(("-shm", "-wal"))
+            for path in entries
+            if path.suffix.lower() == ".sqlite" and path.is_file()
         ),
         key=lambda path: path.stat().st_mtime,
         reverse=True,
     )
     if not files:
-        raise FileNotFoundError(f"No .sqlite database in {directory}")
+        names = ", ".join(path.name for path in entries) or "(empty)"
+        raise FileNotFoundError(
+            f"No .sqlite database in {directory}\n"
+            f"Found: {names}"
+        )
     return files[0]
 
 
@@ -809,7 +823,7 @@ def main() -> int:
         library = load_library(lib_path)
         by_asset = load_highlights(ann_path)
         exports = filter_books(build_exports(library, by_asset), args.book)
-    except (FileNotFoundError, ValueError, sqlite3.Error) as exc:
+    except (FileNotFoundError, PermissionError, ValueError, sqlite3.Error) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         if isinstance(exc, sqlite3.Error):
             print(
