@@ -12,7 +12,7 @@ help:
 	@echo "  make query    - Test RAG retrieval (MSG='...')"
 	@echo "  make serve    - Start FastAPI backend on :8000"
 	@echo "  make site     - Start backend + frontend"
-	@echo "  make publish  - Deploy to CF Pages (wiki-research-4qo.pages.dev)"
+	@echo "  make publish  - Deploy to CF Pages (https://wiki-research.pages.dev)"
 	@echo ""
 	@echo "Research Commands:"
 	@echo "  make markitdown BOOK='Think and Grow Rich' - Convert a book file to sources/"
@@ -147,8 +147,18 @@ push:
 demo-build:
 	cd app/frontend && npm run build:demo
 
-# CF Pages → https://wiki-research.pages.dev
+# CF Pages production → https://wiki-research.pages.dev
+# Account: Beanworkshop2026@gmail.com (token in ../dev.business/.env)
 publish: demo-build
+	@set -a; \
+	if [ -z "$$CLOUDFLARE_API_TOKEN" ] && [ -f "$(ROOT)../dev.business/.env" ]; then \
+	  . "$(ROOT)../dev.business/.env"; \
+	fi; \
+	set +a; \
+	if [ -z "$$CLOUDFLARE_API_TOKEN" ]; then \
+	  echo "Set CLOUDFLARE_API_TOKEN for Beanworkshop2026@gmail.com"; \
+	  exit 1; \
+	fi; \
 	cd workers && npm install && npm run deploy
 
 demo-dev: demo-build

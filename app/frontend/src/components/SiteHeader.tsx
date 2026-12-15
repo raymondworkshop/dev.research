@@ -14,7 +14,7 @@ export function SiteHeader({ active }: { active: 'index' | 'ask' | 'page' }) {
           }}
           className="text-base font-medium tracking-tight text-[#1a1d21] no-underline hover:text-[#174033]"
         >
-          Notes
+          steady-mind
         </a>
         <a
           href={link.href}
