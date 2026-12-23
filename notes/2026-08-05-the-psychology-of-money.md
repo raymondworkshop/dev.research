@@ -56,7 +56,7 @@ labels: green→theme heading; purple→bold; yellow→info; pink→insights; bl
 
 - focus less on specific individuals and case studies and **more on broad patterns**  
 
-- [info] by looking for broad patterns of success and failure. — that people who have control over their time tend to be happier in life
+- [info] by looking for broad patterns of success and failure. — that people who have **control over their time** tend to be happier in life
 
 ## ch3 - Never Enough  
 
@@ -70,7 +70,7 @@ labels: green→theme heading; purple→bold; yellow→info; pink→insights; bl
     - [insights]  **Family and friends** are invaluable  
     - [insights]  **Being loved by those who you want to love you** is invaluable  
     - [insights]  **Happiness** is invaluable  
-    - [insights]  reputation is invaluable  
+    - [insights]  **reputation** is invaluable  
 
 
 ## ch4 - Compounding  
